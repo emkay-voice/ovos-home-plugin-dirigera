@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-home-plugin-dirigera"
+version = "0.1.0a1"
+description = "IKEA DIRIGERA as a brand of ovos-PHAL-plugin-home: IKEA lights, outlets, blinds, air purifiers, sensors, remotes, rooms and scenes in the one home - paired with the hub's button, all in the house. Made for Emkay."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "plugin", "smart-home", "ikea", "dirigera", "tradfri", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Home Automation",
+]
+dependencies = ["ovos-PHAL-plugin-home>=0.1.0a2", "dirigera>=1.2", "zeroconf"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-home-plugin-dirigera"
+Issues = "https://github.com/emkay-voice/ovos-home-plugin-dirigera/issues"
+Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-home/blob/main/SPEC.md"
+Emkay = "https://github.com/emkay-voice/emkay"
+
+[project.entry-points."opm.home"]
+dirigera = "ovos_home_plugin_dirigera:DirigeraBrand"
+
+[tool.setuptools]
+packages = ["ovos_home_plugin_dirigera"]
