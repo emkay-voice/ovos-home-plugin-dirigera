@@ -1,4 +1,4 @@
-# ovos-home-plugin-dirigera
+# <img src='icon.png' card_color='#0058A3' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-dirigera
 
 IKEA's [DIRIGERA](https://www.ikea.com/) hub as one brand of the one home for OpenVoiceOS, [ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home): IKEA lights, outlets, blinds, air purifiers, sensors and remotes, with the rooms and scenes from the IKEA Home smart app.
 
@@ -43,3 +43,5 @@ and send `ovos.home.brand.pair` `{"brand": "dirigera", "hub": "192.168.1.50"}`, 
 ## License
 
 Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+The IKEA logo is a trademark of Inter IKEA Systems B.V. It is shown only to say what this plugin works with, taken from [Home Assistant's brands](https://github.com/home-assistant/brands); this plugin is not made or endorsed by them.
