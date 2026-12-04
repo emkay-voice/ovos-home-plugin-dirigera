@@ -42,4 +42,4 @@ and send `ovos.home.brand.pair` `{"brand": "dirigera", "hub": "192.168.1.50"}`, 
 
 ## License
 
-Apache-2.0
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
