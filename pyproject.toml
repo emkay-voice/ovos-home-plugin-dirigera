@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-home-plugin-dirigera"
-version = "0.1.0a1"
+version = "0.1.0"
 description = "IKEA DIRIGERA as a brand of ovos-PHAL-plugin-home: IKEA lights, outlets, blinds, air purifiers, sensors, remotes, rooms and scenes in the one home - paired with the hub's button, all in the house. Made for Emkay."
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -18,7 +18,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Home Automation",
 ]
-dependencies = ["ovos-PHAL-plugin-home>=0.1.0a2", "dirigera>=1.2", "zeroconf"]
+dependencies = ["ovos-PHAL-plugin-home>=0.1.0", "dirigera>=1.2", "zeroconf"]
 
 [project.optional-dependencies]
 test = ["pytest"]
