@@ -1,5 +1,8 @@
 # <img src='icon.png' card_color='#0058A3' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-dirigera
 
+> **Concept** – an idea being tried out: built, but not yet used day to day.
+> It may change a lot, or be dropped. Not in the Emkay store yet.
+
 IKEA's [DIRIGERA](https://www.ikea.com/) hub as one brand of the one home for OpenVoiceOS, [ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home): IKEA lights, outlets, blinds, air purifiers, sensors and remotes, with the rooms and scenes from the IKEA Home smart app.
 
 Made for [Emkay](https://emkay.ai), and works on any OVOS with the home plugin.
