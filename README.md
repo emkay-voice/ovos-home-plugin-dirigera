@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#0058A3' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-dirigera
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-home-plugin-dirigera/main/icon.png' card_color='#0058A3' width='50' height='50' style='vertical-align:bottom'/> ovos-home-plugin-dirigera
 
 IKEA's [DIRIGERA](https://www.ikea.com/) hub as one brand of the one home for OpenVoiceOS, [ovos-PHAL-plugin-home](https://github.com/emkay-voice/ovos-PHAL-plugin-home): IKEA lights, outlets, blinds, air purifiers, sensors and remotes, with the rooms and scenes from the IKEA Home smart app.
 
